@@ -135,8 +135,8 @@ credit-risk-project
 ## 1. Repository Klonla
 
 ```bash
-git clone https://github.com/kullaniciadi/binfinans.git
-cd binfinans
+git clone https://github.com/yakupcag/credit-risk-project.git
+cd credit-risk-project
 ```
 
 ---
