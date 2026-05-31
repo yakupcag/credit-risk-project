@@ -1,0 +1,23 @@
+# ASP.NET
+bin/
+obj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Model Dosyaları
+*.pkl
+
+# Local Ayarlar
+appsettings.Development.json
+
+# Diğer
+*.user
+*.suo
